@@ -1,0 +1,68 @@
+.div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: calc(100vh - 80px);
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    text-align: center;
+    gap: 10px;
+    background: linear-gradient(90deg,rgba(137, 29, 209, 1) 0%, rgba(163, 29, 253, 1) 50%, rgba(106, 69, 252, 1) 100%);
+    padding: 15px;
+    color: white;
+    border-radius: 8px;
+    align-items: center;
+    max-width: 400px;
+}
+
+.container p{
+    font-weight: 500;
+    font-style: italic;
+    margin-top: -10px;
+    margin-bottom: 5px;
+}
+
+.container h1{
+    font-weight: 600;
+    text-transform: uppercase;
+    font-family: 'Poppins';
+}
+
+.container input{
+    margin: 5px;
+    padding: 7px;
+    border-radius: 4px;
+    border: none;
+    outline: none;
+    font-size: 1.05rem;
+    width: 88%;
+}
+
+.container button{
+    width: 100px;
+    font-weight: 550;
+    font-size: 1rem;
+    padding: 4px;
+    border: none;
+    border-radius: 3px;
+    color: white;
+    background-color: rgb(0, 178, 249);
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+button:hover{
+    background-color: rgb(16, 164, 223);
+}
+
+.logintext{
+    color: rgb(212, 176, 245);
+}
+
+.linkLogin:hover{
+    color: rgb(16, 164, 223);
+}

@@ -1,0 +1,127 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(to right, rgb(162, 2, 255) 15%, rgb(89, 7, 204) 100%);
+    margin: 10px;
+    border-radius: 4px;
+    padding: 10px;
+    padding: 20px;
+    overflow-x: auto;
+}
+
+.container h1{
+    color: white;
+    margin-bottom: 20px;
+}
+
+.table{
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.table thead{
+    background-color: #0099ff;
+    color: white;
+}
+
+.searchContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.searchContainer button{
+    background-color: transparent;
+    width: 40px;
+    height: 40px;
+    padding: none;
+}
+
+.table th,
+.table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.table tr:hover {
+  background-color: #f1f1f1;
+}
+
+.table button {
+  padding: 6px 12px;
+  margin-right: 5px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.table button:first-of-type {
+  background-color: #4caf50;
+  color: white;
+}
+
+.table button:last-of-type {
+  background-color: #f44336;
+  color: white;
+}
+
+.button{
+    background-color: #0099ff;
+    padding: 8px;
+    border-radius: 4px;
+    margin-left: 15px;
+    margin-bottom: 10px;
+    width: auto;
+}
+
+/* Responsividade: scroll horizontal em telas pequenas */
+@media (max-width: 768px) {
+  
+  .table thead{
+    display: none;
+  }
+
+  .table {
+    display: block;
+  }
+
+  .table tbody,
+  .table th,
+  .table td,
+  .table tr {
+    display: block;
+  }
+
+  .table th {
+    background-color: #0099ff;
+    color: white;
+    text-align: right;
+    padding-right: 50%;
+  }
+
+  .table td {
+    position: relative;
+    padding-left: 50%;
+    text-align: left;
+  }
+
+  .table td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 10px;
+    top: 12px;
+    font-weight: bold;
+  }
+
+  .table tr {
+    margin-bottom: 15px;
+  }
+}

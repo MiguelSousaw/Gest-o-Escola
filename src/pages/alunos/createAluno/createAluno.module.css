@@ -1,0 +1,58 @@
+.container{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    height: calc(100vh - 280px);
+    justify-content: center;
+}
+
+.formContainer{
+    display: flex;
+    align-items: center;
+    background: linear-gradient(to right, rgb(162, 2, 255) 15%, rgb(89, 7, 204) 100%);
+    margin: 10px;
+    border-radius: 4px;
+    padding: 20px;
+    width: 400px;
+}
+
+.formContainer form{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+    color: white;
+}
+
+.formContainer form h1{
+    font-family: 'Poppins';
+    font-weight: 500;
+    font-size: 1.7rem;
+}
+
+.formContainer form h2{
+    font-family: 'Poppins';
+    font-weight: lighter;
+    font-size: 1.1rem;
+    text-align: center;
+    margin-bottom: 10px;
+    font-style: italic;
+}
+
+.formContainer form input{
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+.formContainer form button{
+    margin-bottom: -5px;
+}
+
+.inputGroup{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin-bottom: 15px;
+    justify-content: center;
+    align-items: center;
+}
